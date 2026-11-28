@@ -31,8 +31,13 @@ ShelfShare/
 
 ## 1. One-time setup (macOS)
 
+MySQL 8 must be running. We use the MySQL Community Server installer for macOS (the `.dmg` from
+https://dev.mysql.com/downloads/mysql/): start the server under **System Settings → MySQL → Start MySQL
+Server**, or in a terminal with `sudo /usr/local/mysql/support-files/mysql.server start`. The installer puts
+the `mysql` client in `/usr/local/mysql/bin`; to type just `mysql` in the commands below, run
+`export PATH="/usr/local/mysql/bin:$PATH"` first (or use MySQL Workbench).
+
 ```bash
-# MySQL 8 must be running. With Homebrew:  brew install mysql && brew services start mysql
 cd ShelfShare
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
