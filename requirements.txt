@@ -1,0 +1,5 @@
+mysql-connector-python>=8.0
+pandas>=1.5
+streamlit>=1.67
+pillow
+certifi

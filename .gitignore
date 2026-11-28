@@ -1,0 +1,19 @@
+# Your MySQL password: copy config.example.ini to config.ini
+config.ini
+
+# Python and editor files
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+*.log
+
+# Large data files: the loader downloads them, and fetch_covers.py downloads the cover pictures
+data/books.csv
+data/ratings.csv
+data/to_read.csv
+data/books_enriched.csv
+data/books_without_publisher.csv
+data/covers/*
+!data/covers/lookup.csv

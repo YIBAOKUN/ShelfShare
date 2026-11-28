@@ -1,0 +1,35 @@
+# ShelfShare look: a quiet library counter. Paper background, ink-green accent, serif headings.
+[theme]
+base = "light"
+primaryColor = "#0F5C4D"
+backgroundColor = "#FAF8F3"
+secondaryBackgroundColor = "#F1EDE4"
+textColor = "#1F2A27"
+linkColor = "#0F5C4D"
+borderColor = "#E2DBCB"
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "small"
+showWidgetBorder = true
+paddingTop = "1.5rem"
+metricValueFontSize = "2rem"
+# Status colours, toned to the paper background (used by alerts and badges)
+greenColor = "#0F5C4D"
+greenBackgroundColor = "#E4EFEA"
+greenTextColor = "#0F5C4D"
+blueColor = "#3E5F66"
+blueBackgroundColor = "#ECEAE2"
+blueTextColor = "#33474B"
+yellowColor = "#A86B12"
+yellowBackgroundColor = "#F7EEDA"
+yellowTextColor = "#71480B"
+redColor = "#A8402C"
+redBackgroundColor = "#F6E5DF"
+redTextColor = "#8E3322"
+chartCategoricalColors = ["#168A6E"]
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
